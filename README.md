@@ -6,5 +6,6 @@
 ---
 
 ### Portfólio Online  
-🔗 [Acesse o Portfólio](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392413041/)
+🔗 [Acesse o Portfólio](https://brunohenrique022.github.io/ra2581392413041/)
 🎤 [Pitch de Apresentação (vídeo)](https://youtu.be/0YpjeM70fuA)
+
