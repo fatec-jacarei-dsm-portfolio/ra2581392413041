@@ -1,10 +1,15 @@
 /* =================== GLOBAL =================== */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   background-color: #121212;
   color: #EAEAEA;
   margin: 0;
-  padding: 0;
+  padding: 20px 0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -12,30 +17,31 @@ body {
 }
 
 /* =================== CONTAINER =================== */
+
 .container {
   background-color: #1e1e1e;
   width: 90%;
-  max-width: 800px;
+  max-width: 880px;
   padding: 40px;
   border-radius: 16px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
   text-align: center;
   animation: fadeInUp 0.7s ease forwards;
-  opacity: 0;
 }
 
 /* =================== IMAGEM DE PERFIL =================== */
+
 .profile-img {
   width: 140px;
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  
   margin-bottom: 20px;
   border: 3px solid #1F6FEB;
 }
 
 /* =================== TÍTULOS E TEXTOS =================== */
+
 h1 {
   font-size: 1.6rem;
   color: #FFFFFF;
@@ -46,6 +52,7 @@ h1 {
   color: #CCCCCC;
   font-size: 0.95rem;
   margin-bottom: 30px;
+  line-height: 1.6;
 }
 
 h2 {
@@ -56,6 +63,7 @@ h2 {
 }
 
 /* =================== PROJETOS =================== */
+
 .projects {
   list-style: none;
   padding: 0;
@@ -69,78 +77,107 @@ h2 {
   margin: 22px 0;
   border-radius: 12px;
   background-color: #1a1a1a30;
-  transition: background-color 0.3s ease, transform 0.2s ease;
-  cursor: default !important;
+  transition: background-color 0.3s ease;
 }
 
 .project-item:hover {
   background-color: #1a1a1a;
 }
 
-/* Somente a imagem é link */
+/* =================== LOGO DOS PROJETOS =================== */
+
 .project-logo {
-  width: 70px;
-  height: 70px;
+  width: 82px;
+  height: 82px;
   object-fit: contain;
   border-radius: 10px;
-  background-color: #ffffff;
+  background-color: #FFFFFF;
   padding: 6px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
 }
 
-/* Hover da imagem */
 .project-logo:hover {
   transform: scale(1.10);
   box-shadow: 0 0 12px #1F6FEB;
 }
 
-/* ======== TÍTULO ======== */
+/* =================== TÍTULO DOS PROJETOS =================== */
+
 .project-title {
   margin-top: 10px;
   font-size: 1rem;
   font-weight: 700;
-  color: #00C9A7; /* Verde */
+  color: #00C9A7;
   transition: color 0.3s ease;
 }
 
-/* ======== DESCRIÇÃO ======== */
+/* =================== DESCRIÇÃO DOS PROJETOS =================== */
+
 .project-desc {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 0.9rem;
-  color: #00C9A7; 
-  line-height: 1.4;
+  color: #00C9A7;
+  line-height: 1.5;
   transition: color 0.3s ease;
 }
 
-/* Título e descrição mudam de cor no hover */
 .project-item:hover .project-title,
 .project-item:hover .project-desc {
-  color: #FFD166; 
+  color: #FFD166;
 }
 
-/* ======== PARTICIPAÇÃO — SANFONA ======== */
+/* =================== PARTICIPAÇÃO INDIVIDUAL =================== */
+
 .project-participacao {
-  margin-top: 10px;
+  margin-top: 12px;
   font-size: 0.9rem;
-  color: #ffffff;
-  line-height: 1.4;
-
-  /* escondido inicialmente */
-  max-height: 0;
-  opacity: 0;
-  overflow: hidden;
-
-  transition: max-height 0.45s ease, opacity 0.4s ease;
+  color: #FFFFFF;
+  line-height: 1.6;
 }
 
-/* aparece ao passar o mouse */
-.project-item:hover .project-participacao {
-  max-height: 200px;
-  opacity: 1;
+.project-participacao strong {
+  color: #EAEAEA;
 }
 
-/* =================== SEÇÃO VAZIA (SEM PROJETOS) =================== */
+/* =================== TECNOLOGIAS POR PROJETO =================== */
+
+.project-tech-title {
+  color: #1F6FEB;
+  font-size: 0.95rem;
+  margin-top: 20px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills li {
+  background-color: #2a2a2a;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #EAEAEA;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Hover azul das tecnologias */
+
+.skills li:hover {
+  transform: scale(1.05);
+  background-color: #1F6FEB;
+}
+
+/* =================== SEÇÕES SEM PROJETOS =================== */
 
 .empty-section {
   background-color: #1a1a1a30;
@@ -154,13 +191,14 @@ h2 {
   border-left: 3px solid #1F6FEB;
 }
 
-
 /* =================== OUTRAS ATIVIDADES =================== */
-.other-works-section h2 {
-  color: #1F6FEB;
-  font-size: 1.2rem;
-  margin-top: 40px;
-  margin-bottom: 20px;
+
+.other-works-desc {
+  font-size: 0.95rem;
+  color: #CCCCCC;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  text-align: center;
 }
 
 .other-links {
@@ -168,8 +206,34 @@ h2 {
   padding: 0;
 }
 
-.other-links li {
-  margin: 10px 0;
+.other-item {
+  background-color: #1a1a1a30;
+  border-radius: 12px;
+  margin: 15px 0;
+  padding: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.other-item:hover {
+  background-color: #1a1a1a;
+}
+
+.other-title {
+  font-size: 1rem;
+  color: #00C9A7;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.other-item:hover .other-title {
+  color: #FFD166;
+}
+
+.other-content {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #CCCCCC;
+  line-height: 1.5;
 }
 
 .other-links a {
@@ -183,35 +247,45 @@ h2 {
   color: #FFD166;
 }
 
-/* =================== HABILIDADES =================== */
-.skills-section h2 {
-  color: #1F6FEB;
+/* =================== FORMAÇÃO ACADÊMICA =================== */
+
+.education-section {
+  margin-top: 40px;
 }
 
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  list-style: none;
-  padding: 0;
+.education-item {
+  background-color: #1a1a1a30;
+  border-radius: 12px;
+  padding: 20px;
+  border-left: 3px solid #1F6FEB;
+  transition: background-color 0.3s ease;
 }
 
-.skills li {
-  background-color: #2a2a2a;
-  padding: 8px 16px;
-  border-radius: 20px;
-  color: #EAEAEA;
-  font-weight: 500;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+.education-item:hover {
+  background-color: #1a1a1a;
 }
 
-.skills li:hover {
-  transform: scale(1.05);
-  background-color: #1F6FEB;
+.education-item h3 {
+  color: #00C9A7;
+  font-size: 1rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.education-item p {
+  color: #CCCCCC;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.education-item .education-date {
+  color: #AAAAAA;
+  font-size: 0.85rem;
 }
 
 /* =================== CONTATO =================== */
+
 .contact-section {
   margin-top: 50px;
 }
@@ -237,15 +311,23 @@ h2 {
 }
 
 /* =================== RODAPÉ =================== */
+
 .footer {
   margin-top: 40px;
   font-size: 0.8rem;
-  color: #888;
+  color: #888888;
 }
 
 /* =================== RESPONSIVIDADE =================== */
+
 @media (max-width: 768px) {
+
+  body {
+    padding: 12px 0;
+  }
+
   .container {
+    width: 95%;
     padding: 20px;
   }
 
@@ -262,34 +344,74 @@ h2 {
     font-size: 0.85rem;
   }
 
+  .project-item {
+    padding: 15px;
+    margin: 18px 0;
+  }
+
+  .project-logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .project-title {
+    font-size: 0.95rem;
+  }
+
+  .project-desc,
+  .project-participacao {
+    font-size: 0.85rem;
+  }
+
+  .project-tech-title {
+    font-size: 0.9rem;
+  }
+
   .skills {
     gap: 8px;
   }
 
   .skills li {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     padding: 6px 12px;
   }
 
-  .project-logo {
-    width: 40px;
-    height: 40px;
+  .education-item {
+    padding: 15px;
   }
 
-  .project-text {
-    font-size: 0.9rem;
+  .contact-links {
+    gap: 15px;
+  }
+}
+
+/* =================== TELAS MENORES =================== */
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 15px;
+  }
+
+  .profile-img {
+    width: 110px;
+    height: 110px;
+  }
+
+  .project-item {
+    padding: 12px;
+  }
+
+  .skills li {
+    font-size: 0.75rem;
+    padding: 6px 10px;
   }
 }
 
 /* =================== ANIMAÇÕES =================== */
-.container,
-.profile-img,
-.projects a,
-.skills li {
-  transition: all 0.3s ease-in-out;
-}
 
 @keyframes fadeInUp {
+
   from {
     transform: translateY(20px);
     opacity: 0;
@@ -301,109 +423,91 @@ h2 {
   }
 }
 
-/* =================== SANFONA (ACCORDION) =================== */
-.project-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 18px;
-  margin: 22px 0;
-  border-radius: 12px;
-  background-color: #1a1a1a30;
-  transition: background-color 0.3s ease;
-  cursor: pointer;
+/* =================== ACESSIBILIDADE =================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
-.project-item:hover {
+a:focus-visible {
+  outline: 2px solid #1F6FEB;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* =================== PADRONIZAÇÃO DAS SEÇÕES =================== */
+
+.empty-section,
+.other-works-desc {
+  background-color: #1a1a1a30;
+  border-radius: 12px;
+  border-left: 3px solid #1F6FEB;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.empty-section:hover,
+.other-works-desc:hover {
   background-color: #1a1a1a;
 }
 
-/* Container do texto */
-.accordion {
-  width: 100%;
-  text-align: center;
-}
-
-/* Título sempre visível */
-.project-title {
-  margin-top: 10px;
-  font-size: 1rem;
-  font-weight: 700;
-  color: #00C9A7;
-  transition: color 0.3s ease;
-}
-
-.project-title:hover {
-  color: #FFD166;
-}
-
-/* Conteúdo escondido inicialmente */
-.project-info {
-  margin-top: 6px;
-  font-size: 0.9rem;
-  line-height: 1.4;
-  color: #cfcfcf;
-
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  transition: max-height 0.45s ease, opacity 0.4s ease;
-}
-
-.project-item:hover .project-info {
-  max-height: 200px; 
-  opacity: 1;
-}
-
 /* =================== OUTRAS ATIVIDADES — SANFONA =================== */
+
 .other-item {
   background-color: #1a1a1a30;
   border-radius: 12px;
-  margin: 15px 0;
-  padding: 15px;
-  cursor: pointer;
+  border-left: none;
+  padding: 18px;
   transition: background-color 0.3s ease;
-  cursor: default !important;
 }
 
 .other-item:hover {
   background-color: #1a1a1a;
 }
 
-.other-title {
-  font-size: 1rem;
-  color: #00C9A7;
-  font-weight: 700;
-  transition: color 0.3s ease;
-}
-
-.other-title:hover {
-  color: #FFD166;
-}
+/* Descrição e link escondidos inicialmente */
 
 .other-content {
-  margin-top: 10px;
-  font-size: 0.9rem;
-  color: #CCCCCC;
-  line-height: 1.4;
-
   max-height: 0;
   opacity: 0;
   overflow: hidden;
-  transition: max-height 0.45s ease, opacity 0.4s ease;
+  margin-top: 0;
+  transition: max-height 0.45s ease,
+              opacity 0.4s ease,
+              margin-top 0.3s ease;
 }
 
-.other-item:hover .other-content {
-  max-height: 200px;
+/* Exibe o conteúdo ao passar o mouse ou focar pelo teclado */
+
+.other-item:hover .other-content,
+.other-item:focus-within .other-content {
+  max-height: 500px;
   opacity: 1;
+  margin-top: 10px;
 }
 
-/* Descrição geral da seção */
-.other-works-desc {
-  font-size: 0.95rem;
-  color: #CCCCCC;
-  margin-bottom: 15px;
-  line-height: 1.5;
-  text-align: center;
+/* =================== RESPONSIVIDADE =================== */
+
+@media (max-width: 768px) {
+  .empty-section,
+  .other-works-desc,
+  .other-item {
+    padding: 15px;
+  }
 }
 
+/* Mantém o conteúdo acessível em dispositivos sem mouse */
+
+@media (hover: none) {
+  .other-content {
+    max-height: none;
+    opacity: 1;
+    margin-top: 10px;
+  }
+}
